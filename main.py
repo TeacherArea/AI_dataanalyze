@@ -1,13 +1,18 @@
-from data import create_data
 from diagram import show_histogram
+import statistic
 
-import data as d
+mean_prices, median_prices, mode_prices = statistic.analyze_prices()
+game_hours, mean_game_hours, median_game_hours, mode_game_mode = statistic.analyze_game_hour()
 
-print(d.enNyMetod())
+"""
+print("Cyklarans medelpris:", mean_prices)
+print("\nCyklarnas medianpris:", median_prices)
+print("\nCyklarnas typvärde:", mode_prices)
+"""
 
-analyze_data = create_data()
-print("\nAntal värden i metoden create:data():", len(analyze_data))
-print("\n\nFörsta tio värdena: ", analyze_data[:10])
-print("\n\nAlla värden: ", analyze_data)
-show_histogram(analyze_data)
-print("\nDenna text dyker inte upp i ditt CLI förrän histogrammet är avslutat.\nTecknet \\n används för att byta en rad innuti funktionen print().\n")
+print("Alla spelade timmmar:", game_hours)
+print("Speltidens medel:", mean_game_hours)
+print("\nSpeltidens median:", median_game_hours)
+print("\nSpeltidens typvärde:", mode_game_mode)
+
+show_histogram(game_hours)
