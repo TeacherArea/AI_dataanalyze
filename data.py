@@ -4,5 +4,11 @@ def create_data():
     data = numpy.random.uniform(0.0, 40.0, 50)
     return data
 
-def enNyMetod():
-    return "Hello från den nya metoden"
+def get_bike_pices():
+    bike_prices = [ 1200, 1100, 1200, 1300, 4500 ]
+    return bike_prices
+
+def get_game_times():
+    game_hours = numpy.random.randint(0, 20, 50)
+    #game_hours = numpy.append(game_hours, [67, 82])
+    return game_hours
