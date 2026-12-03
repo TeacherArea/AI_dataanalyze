@@ -15,3 +15,9 @@ def analyze_game_hour() :
     game_hours_middle = np.median(game_hours)
     game_hours_mode = stats.mode(game_hours)
     return game_hours, game_hours_average, game_hours_middle, game_hours_mode
+
+
+def get_percentile(percentile):
+    persons_age = data.get_persons_age()
+    perc = np.percentile(persons_age, percentile)
+    return perc
