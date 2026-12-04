@@ -13,7 +13,7 @@ def get_game_times():
     #game_hours = numpy.append(game_hours, [67, 82])
     return game_hours
 
-def get_waiting_times_better(mean, std, size):
+def get_waiting_times(mean, std, size):
     waiting_times = numpy.random.normal(mean, std, size)
     return waiting_times
 

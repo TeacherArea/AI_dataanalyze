@@ -2,8 +2,8 @@ import matplotlib.pyplot as plt
 import numpy
 import data
 
-queue1 = data.get_waiting_times_better(15, 3, 200)
-queue2 = data.get_waiting_times_better(15, 20, 200)
+queue1 = data.get_waiting_times(15, 3, 200)
+queue2 = data.get_waiting_times(15, 20, 200)
 
 queue1 = numpy.clip(queue1, 0, None)
 queue2 = numpy.clip(queue2, 0, None)
